@@ -39,10 +39,10 @@ const QUOTES = [
 const ROLES = [
   { id: 'sales'     as AppView, label: 'Sales',     desc: 'Leads, customer & inquiry',      color: 'oklch(0.45 0.18 270)', ready: true  },
   { id: 'marketing' as AppView, label: 'Marketing',  desc: 'Quotation, follow up & deal',    color: 'oklch(0.5 0.18 200)',  ready: true  },
-  { id: 'cso'       as const,   label: 'CSO',        desc: 'Operational execution',          color: 'oklch(0.5 0.15 10)',   ready: false },
-  { id: 'finance'   as const,   label: 'Finance',    desc: 'Invoice, billing & laporan',     color: 'oklch(0.5 0.15 55)',   ready: false },
-  { id: 'trucking'  as const,   label: 'Trucking',   desc: 'Fleet, rute & delivery',         color: 'oklch(0.55 0.16 90)',  ready: false },
-  { id: 'ceo'       as const,   label: 'CEO',        desc: 'Executive overview & analytics', color: 'oklch(0.55 0.15 30)',  ready: false },
+  { id: 'cso'       as AppView, label: 'CSO',        desc: 'Operational execution',          color: 'oklch(0.52 0.19 10)',  ready: true  },
+  { id: 'finance'   as AppView, label: 'Finance',    desc: 'Invoice, billing & laporan',     color: 'oklch(0.52 0.15 220)', ready: true  },
+  { id: 'trucking'  as AppView, label: 'Trucking',   desc: 'Fleet, rute & delivery',         color: 'oklch(0.50 0.17 155)', ready: true  },
+  { id: 'ceo'       as AppView, label: 'CEO',        desc: 'Executive overview & analytics', color: 'oklch(0.40 0.10 260)', ready: true  },
   { id: 'admin'     as const,   label: 'Admin',      desc: 'System & user management',       color: 'oklch(0.55 0.18 260)', ready: false },
 ]
 
