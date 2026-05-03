@@ -7,6 +7,8 @@ import CSOLayout from './pages/cso/CSOLayout'
 import TruckingLayout from './pages/trucking/TruckingLayout'
 import FinanceLayout from './pages/finance/FinanceLayout'
 import CEOLayout from './pages/ceo/CEOLayout'
+import AdminLayout from './pages/admin/AdminLayout'
+import CustomerLayout from './pages/customer/CustomerLayout'
 
 type AppState = 'login' | AppView
 
@@ -20,6 +22,8 @@ export default function App() {
   if (state === 'trucking')  return <TruckingLayout onBack={() => setState('login')} />
   if (state === 'finance')   return <FinanceLayout onBack={() => setState('login')} />
   if (state === 'ceo')       return <CEOLayout onBack={() => setState('login')} />
+  if (state === 'admin')     return <AdminLayout onBack={() => setState('login')} />
+  if (state === 'customer')  return <CustomerLayout onBack={() => setState('login')} />
 
   return null
 }

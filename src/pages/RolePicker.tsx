@@ -1,4 +1,4 @@
-type AppView = 'sales' | 'marketing' | 'cso' | 'trucking' | 'finance' | 'ceo'
+type AppView = 'sales' | 'marketing' | 'cso' | 'trucking' | 'finance' | 'ceo' | 'admin' | 'customer'
 
 interface Role {
   id: AppView

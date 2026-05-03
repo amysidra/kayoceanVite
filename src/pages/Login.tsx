@@ -43,7 +43,8 @@ const ROLES = [
   { id: 'finance'   as AppView, label: 'Finance',    desc: 'Invoice, billing & laporan',     color: 'oklch(0.52 0.15 220)', ready: true  },
   { id: 'trucking'  as AppView, label: 'Trucking',   desc: 'Fleet, rute & delivery',         color: 'oklch(0.50 0.17 155)', ready: true  },
   { id: 'ceo'       as AppView, label: 'CEO',        desc: 'Executive overview & analytics', color: 'oklch(0.40 0.10 260)', ready: true  },
-  { id: 'admin'     as const,   label: 'Admin',      desc: 'System & user management',       color: 'oklch(0.55 0.18 260)', ready: false },
+  { id: 'admin'     as AppView, label: 'Admin',      desc: 'System & user management',       color: 'oklch(0.55 0.18 260)', ready: true  },
+  { id: 'customer'  as AppView, label: 'Customer',   desc: 'Portal pengiriman & invoice',     color: 'oklch(0.52 0.18 180)', ready: true  },
 ]
 
 // ── Role Dialog ───────────────────────────────────────────────────────────────

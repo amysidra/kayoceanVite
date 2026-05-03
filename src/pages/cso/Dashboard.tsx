@@ -172,31 +172,6 @@ function DonutChart({ data, delay = 0 }: { data: { label: string; value: number;
   )
 }
 
-function BarChart({ data, delay = 0, valueFormat = (v: number) => String(v), stroke = ACCENT }: {
-  data: { label: string; value: number; sub?: string }[]; delay?: number; valueFormat?: (v: number) => string; stroke?: string
-}) {
-  const max = Math.max(...data.map(d => d.value))
-  const prog = useMountProgress(900, delay)
-  return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
-      {data.map((d, i) => {
-        const w = (d.value / max) * 100 * Math.min(1, Math.max(0, prog * data.length - i))
-        return (
-          <div key={d.label}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: 6 }}>
-              <span style={{ fontSize: 13, color: 'var(--text-1)', fontWeight: 500 }}>{d.label}</span>
-              <span style={{ fontSize: 13, color: 'var(--text-2)', fontFamily: 'ui-monospace,monospace', fontWeight: 500 }}>{valueFormat(d.value)}{d.sub && <span style={{ marginLeft: 8, fontSize: 11, color: 'var(--text-3)' }}>{d.sub}</span>}</span>
-            </div>
-            <div style={{ height: 8, background: 'var(--bg-2)', borderRadius: 4, overflow: 'hidden' }}>
-              <div style={{ height: '100%', width: `${w}%`, background: stroke, borderRadius: 4, transition: 'width 0.3s ease-out' }} />
-            </div>
-          </div>
-        )
-      })}
-    </div>
-  )
-}
-
 const JOB_TREND   = [{label:'Nov',value:18},{label:'Des',value:22},{label:'Jan',value:19},{label:'Feb',value:25},{label:'Mar',value:28},{label:'Apr',value:24}]
 const DOC_TREND   = [{label:'Nov',value:142},{label:'Des',value:158},{label:'Jan',value:149},{label:'Feb',value:171},{label:'Mar',value:188},{label:'Apr',value:186}]
 const JOB_STATUS  = [
